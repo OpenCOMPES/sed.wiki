@@ -14,7 +14,7 @@ A few common issues:
   * Fix: Change histrogram mode to _numpy_
       ```python
       binning:
-        mode: numpy
+        hist_mode: numpy
       ```
 ### Collect and save metadata
 To setup metadata collection, please define the metadata section in the config file
